@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<title>LinkStash</title>
+<link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">⛓</span>
+      <span class="brand-name">LinkStash</span>
+    </div>
+    <button id="toggleAddBtn" class="btn-add-toggle" title="Tambah grup / link">
+      <span id="toggleAddIcon">+</span> Tambah
+    </button>
+  </header>
+
+  <div class="search-bar">
+    <span class="search-icon">🔍</span>
+    <input id="globalSearch" type="text" placeholder="Cari link atau grup…" />
+  </div>
+
+  <section id="addPanel" class="add-panel hidden">
+    <div class="add-block">
+      <div class="add-label">Grup baru</div>
+      <div class="row">
+        <input id="newGroupInput" type="text" placeholder="Nama grup…" />
+        <button id="addGroupBtn" class="btn-outline">Buat</button>
+      </div>
+    </div>
+
+    <div class="add-divider"></div>
+
+    <div class="add-block">
+      <div class="add-label">Variable</div>
+      <div class="hint">Pakai di link dengan format <code>{nama}</code>, contoh: <code>https://{domain}/login?token={token}</code></div>
+      <div class="row">
+        <input id="varNameInput" type="text" placeholder="nama (mis. domain)" />
+        <input id="varValueInput" type="text" placeholder="nilai" />
+        <button id="addVarBtn" class="btn-outline">Tambah</button>
+      </div>
+      <ul id="varList" class="var-list"></ul>
+    </div>
+
+    <div class="add-divider"></div>
+
+    <div class="add-block">
+      <div class="add-label">Tambah link</div>
+      <div class="row">
+        <select id="groupSelect"></select>
+      </div>
+      <div class="row">
+        <input id="urlInput" type="text" placeholder="https://contoh.com" />
+      </div>
+      <div class="row">
+        <input id="titleInput" type="text" placeholder="Judul link (opsional)" />
+      </div>
+      <div class="row row-split">
+        <button id="saveTabBtn" class="btn-ghost">+ Tab ini</button>
+        <button id="addLinkBtn" class="btn-primary">Simpan</button>
+      </div>
+    </div>
+
+    <div class="add-divider"></div>
+
+    <div class="add-block">
+      <div class="add-label">Export / Import</div>
+      <div class="row">
+        <button id="exportBtn" class="btn-outline">⬇ Export JSON</button>
+        <button id="importBtn" class="btn-outline">⬆ Import JSON</button>
+      </div>
+      <input id="importFileInput" type="file" accept=".json,application/json" hidden />
+    </div>
+  </section>
+
+  <main id="groupsList" class="groups"></main>
+
+  <p id="emptyState" class="empty-state" hidden>
+    Belum ada grup. Klik <strong>Tambah</strong> untuk membuat grup pertamamu.
+  </p>
+
+  <script src="popup.js"></script>
+</body>
+</html>
