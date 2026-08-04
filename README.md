@@ -10,6 +10,7 @@
 * **Dynamic Variables:** Use variables like `{base_url}` inside your links for flexible and fast redirects.
 * **Fast Redirects:** Instantly navigate to your target links without remembering long URLs.
 * **Clean & Simple UI:** A lightweight and intuitive popup interface directly inside your Chrome browser.
+* **Export & Import:** Back up your groups and shortcuts to a file, or import them on another device to restore your setup in seconds.
 
 ---
 
@@ -51,6 +52,17 @@ You can leverage dynamic variables when defining destination URLs.
 | Result | `https://github.com/SciverZx/LinkStash` |
 
 The extension automatically resolves the variable and redirects to the final URL.
+
+### 3. Exporting & Importing Data
+
+Use this to back up your shortcuts or move them to another browser/device:
+
+1. Click the LinkStash icon in your Chrome toolbar.
+2. Open the **Export/Import** menu in the popup.
+3. **To export:** click **Export**, and your groups & shortcuts will be saved as a file (e.g. `.json`) to your downloads.
+4. **To import:** click **Import**, select a previously exported file, and your groups & shortcuts will be restored.
+
+> ⚠️ Importing will merge or overwrite existing data depending on your current setup, so it's a good idea to export a backup first before importing new data.
 
 ---
 
