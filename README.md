@@ -19,39 +19,44 @@ Since this extension is currently running locally, you can load it in Developer 
 
 1. **Clone this repository:**
    ```bash
-   git clone [https://github.com/SciverZx/LinkStash.git](https://github.com/SciverZx/LinkStash.git)
-
-2. Open Google Chrome and navigate to the Extensions page:chrome://extensions/
-
-3. Enable Developer mode using the toggle switch in the top-right corner.
-
-4. Click the Load unpacked button in the top-left corner.
-
-5. Select your local LinkStash project directory.
+   git clone https://github.com/SciverZx/LinkStash.git
+   ```
+2. Open Google Chrome and navigate to the Extensions page: `chrome://extensions/`
+3. Enable **Developer mode** using the toggle switch in the top-right corner.
+4. Click the **Load unpacked** button in the top-left corner.
+5. Select your local `LinkStash` project directory.
 
 LinkStash is now ready to use! 🎉
 
-💡 How to Use
-1. Creating Groups & Shortcuts
-Click the LinkStash icon in your Chrome toolbar.
+---
 
-Create a new group or select an existing one.
+## 💡 How to Use
 
-Add a new shortcut name along with its destination URL.
+### 1. Creating Groups & Shortcuts
 
-2. Using the {base_url} Variable
-You can leverage dynamic variables when defining destination URLs:
+1. Click the LinkStash icon in your Chrome toolbar.
+2. Create a new group or select an existing one.
+3. Add a new shortcut name along with its destination URL.
 
-Example Configuration:
+### 2. Using the `{base_url}` Variable
 
-Variable {base_url} = https://github.com
+You can leverage dynamic variables when defining destination URLs.
 
-Target Link = {base_url}/SciverZx/LinkStash
+**Example configuration:**
 
-Result: The extension automatically resolves and redirects to https://github.com/SciverZx/LinkStash.
+| Field | Value |
+|---|---|
+| Variable | `{base_url}` = `https://github.com` |
+| Target Link | `{base_url}/SciverZx/LinkStash` |
+| Result | `https://github.com/SciverZx/LinkStash` |
 
-📁 Project Structure
-Plaintext
+The extension automatically resolves the variable and redirects to the final URL.
+
+---
+
+## 📁 Project Structure
+
+```
 LinkStash/
 ├── icons/            # Extension icons (16px, 32px, 48px, 128px)
 ├── manifest.json     # Chrome Extension Manifest V3 configuration
@@ -59,6 +64,10 @@ LinkStash/
 ├── popup.css         # UI styling
 ├── popup.js          # App logic & shortcut management
 └── background.js     # Background scripts for handling redirects
+```
 
-📄 License
+---
+
+## 📄 License
+
 This project is created for personal use and open for further development.
