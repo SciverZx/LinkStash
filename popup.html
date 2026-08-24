@@ -12,33 +12,33 @@
       <span class="brand-name">LinkStash</span>
     </div>
     <button id="toggleAddBtn" class="btn-add-toggle" title="Tambah grup / link">
-      <span id="toggleAddIcon">+</span> Tambah
+      <span id="toggleAddIcon">+</span> <span id="toggleAddText">Tambah</span>
     </button>
   </header>
 
   <div class="search-bar">
     <span class="search-icon">🔍</span>
-    <input id="globalSearch" type="text" placeholder="Cari link atau grup…" />
+    <input id="globalSearch" type="text" />
   </div>
 
   <section id="addPanel" class="add-panel hidden">
     <div class="add-block">
-      <div class="add-label">Grup baru</div>
+      <div class="add-label" id="newGroupLabel">Grup baru</div>
       <div class="row">
-        <input id="newGroupInput" type="text" placeholder="Nama grup…" />
-        <button id="addGroupBtn" class="btn-outline">Buat</button>
+        <input id="newGroupInput" type="text" />
+        <button id="addGroupBtn" class="btn-outline"></button>
       </div>
     </div>
 
     <div class="add-divider"></div>
 
     <div class="add-block">
-      <div class="add-label">Variable</div>
-      <div class="hint">Pakai di link dengan format <code>{nama}</code>, contoh: <code>https://{domain}/login?token={token}</code></div>
+      <div class="add-label" id="varLabel">Variable</div>
+      <div class="hint" id="varHint"></div>
       <div class="row">
-        <input id="varNameInput" type="text" placeholder="nama (mis. domain)" />
-        <input id="varValueInput" type="text" placeholder="nilai" />
-        <button id="addVarBtn" class="btn-outline">Tambah</button>
+        <input id="varNameInput" type="text" />
+        <input id="varValueInput" type="text" />
+        <button id="addVarBtn" class="btn-outline"></button>
       </div>
       <ul id="varList" class="var-list"></ul>
     </div>
@@ -46,7 +46,7 @@
     <div class="add-divider"></div>
 
     <div class="add-block">
-      <div class="add-label">Tambah link</div>
+      <div class="add-label" id="linkFormLabel">Tambah link</div>
       <div class="row">
         <select id="groupSelect"></select>
       </div>
@@ -54,21 +54,25 @@
         <input id="urlInput" type="text" placeholder="https://contoh.com" />
       </div>
       <div class="row">
-        <input id="titleInput" type="text" placeholder="Judul link (opsional)" />
+        <input id="titleInput" type="text" />
+      </div>
+      <div class="row">
+        <input id="aliasInput" type="text" />
       </div>
       <div class="row row-split">
-        <button id="saveTabBtn" class="btn-ghost">+ Tab ini</button>
-        <button id="addLinkBtn" class="btn-primary">Simpan</button>
+        <button id="saveTabBtn" class="btn-ghost"></button>
+        <button id="cancelEditBtn" class="btn-ghost hidden"></button>
+        <button id="addLinkBtn" class="btn-primary"></button>
       </div>
     </div>
 
     <div class="add-divider"></div>
 
     <div class="add-block">
-      <div class="add-label">Export / Import</div>
+      <div class="add-label" id="exportLabel">Export / Import</div>
       <div class="row">
-        <button id="exportBtn" class="btn-outline">⬇ Export JSON</button>
-        <button id="importBtn" class="btn-outline">⬆ Import JSON</button>
+        <button id="exportBtn" class="btn-outline"></button>
+        <button id="importBtn" class="btn-outline"></button>
       </div>
       <input id="importFileInput" type="file" accept=".json,application/json" hidden />
     </div>
@@ -76,10 +80,9 @@
 
   <main id="groupsList" class="groups"></main>
 
-  <p id="emptyState" class="empty-state" hidden>
-    Belum ada grup. Klik <strong>Tambah</strong> untuk membuat grup pertamamu.
-  </p>
+  <p id="emptyState" class="empty-state" hidden></p>
 
+  <script src="lang.js"></script>
   <script src="popup.js"></script>
 </body>
 </html>

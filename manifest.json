@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "LinkStash — Grup Link Sekali Klik",
+  "name": "LinkStash",
   "version": "1.0.0",
   "description": "Simpan link ke dalam grup, klik untuk langsung redirect ke URL tujuan.",
   "permissions": ["storage", "tabs", "activeTab", "contextMenus"],
